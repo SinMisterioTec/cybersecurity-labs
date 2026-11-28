@@ -46,9 +46,9 @@ Cada laboratorio documenta los procedimientos realizados, las configuraciones ut
 Cada laboratorio utiliza la siguiente estructura, adaptada según sus necesidades:
 
 1. Objetivo
-2. Fundamentos técnicos
-3. Entorno
-4. Requisitos
+2. Fundamentos técnicos (qué es y para qué sirve)
+3. Requisitos
+4. Entorno
 5. Implementación paso a paso
 6. Validación
 7. Demostración y evidencias
