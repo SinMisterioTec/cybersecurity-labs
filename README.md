@@ -24,11 +24,14 @@ Cada laboratorio documenta los procedimientos realizados, las configuraciones ut
 - Validar conocimientos mediante evidencias.
 - Construir un portafolio técnico profesional.
 
+
 ## 📂 Laboratory index
 
 | ID | Laboratory | Category | Level | Status |
 |---|---|---|---|---|
 | LAB-0001 | [Linux Permissions](./LAB-0001%20Linux%20Permissions/01-docs/README.md) | Linux | Fundamentals | Completed |
+| LAB-0002 | [EternalBlue (MS17-010)](./Network-Pentesting/LAB-0002-EternalBlue/01-docs/) | Network Pentesting | Intermediate | Completed |
+
 
 ## 🧠 Learning areas
 
